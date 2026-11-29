@@ -27,6 +27,16 @@ I make games in Godot and Roblox, and design products from the first idea to a p
 
 ---
 
+### Projects
+
+<a href="https://github.com/iambahodir/terrasync">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=iambahodir&repo=terrasync&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="TerraSync" />
+</a>
+
+**[TerraSync](https://github.com/iambahodir/terrasync)** - NASA Space Apps Challenge 2026. A decision-support tool for farmers: draw a field on the map and get crop rotation strategies built on NASA satellite data (NASA POWER, GIBS, EONET), plus an AI agronomist chat and Telegram weather alerts. Built with Next.js, TypeScript, FastAPI and Gemini.
+
+---
+
 ### What I Do
 
 - **AI Agents:** I build working AI agents that handle tasks on their own: automation, research, assistants and bots.
